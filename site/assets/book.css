@@ -1,0 +1,34 @@
+/* Step-by-step booking dialog. Square corners (3-4px), one question per screen, the red action bottom right. */
+.bk { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 1px solid #d9d9d9; border-radius: 4px; background: #fff; color: #0a0a0a;
+  box-shadow: 0 2px 6px rgb(0 0 0 / .08), 0 24px 64px rgb(0 0 0 / .18); }
+.bk::backdrop { background: rgb(10 10 10 / .42); }
+.bk[open] { animation: bk-in .32s cubic-bezier(.16, 1, .3, 1); }
+@keyframes bk-in { from { opacity: 0; transform: translateY(10px) scale(.985); } }
+.bk__form { display: grid; padding: 20px 24px 18px; }
+.bk__top { display: flex; align-items: center; gap: 12px; }
+.bk__kick { margin: 0; font: 600 14px/1.3 var(--font-text); }
+.bk__count { margin-left: auto; font: 500 13px/1 var(--font-text); color: #6b6b6b; font-variant-numeric: tabular-nums; }
+.bk__x { display: grid; place-items: center; width: 32px; height: 32px; margin-right: -8px; border: 0; border-radius: 3px; background: none; color: #444; cursor: pointer; }
+.bk__x:hover { background: #f2f2f2; }
+.bk__bar { height: 2px; margin: 14px 0 24px; background: #ececec; }
+.bk__bar i { display: block; height: 100%; background: var(--p-accent, #d92b21); transform-origin: left; transform: scaleX(.25); transition: transform .35s cubic-bezier(.16, 1, .3, 1); }
+.bk__label { display: block; margin: 0; font: 500 clamp(22px, 4.6vw, 26px)/1.2 var(--font-display); letter-spacing: -0.02em; }
+.bk__hint { margin: 6px 0 16px; font-size: 15px; color: #4a4a4a; }
+.bk__input { width: 100%; height: 52px; padding: 0 14px; border: 1px solid #bdbdbd; border-radius: 3px; background: #fff; font: 400 18px/1 var(--font-text); color: #0a0a0a; }
+.bk__input:focus { outline: 2px solid var(--p-accent, #d92b21); outline-offset: 1px; border-color: transparent; }
+.bk__input[aria-invalid="true"] { border-color: #a3190f; }
+.bk__err { min-height: 1.4em; margin: 8px 0 0; font-size: 14px; color: #a3190f; }
+.bk__err a { color: inherit; }
+.bk__hp { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); border: 0; opacity: 0; }
+.bk__nav { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.bk__grow { flex: 1; }
+.bk__back, .bk__skip { height: 44px; padding: 0 14px; border: 0; border-radius: 3px; background: none; font: 500 15px/1 var(--font-text); color: #333; cursor: pointer; }
+.bk__back:hover, .bk__skip:hover { background: #f2f2f2; }
+.bk__back { margin-left: -14px; }
+.bk__next { min-height: 44px; }
+.bk__done { padding-bottom: 4px; }
+.bk__done .bk__p { margin: 10px 0 20px; font-size: 16px; line-height: 1.55; color: #333; }
+.bk__alt { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid #ececec; font-size: 13px; color: #6b6b6b; }
+.bk__alt a { color: inherit; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .bk[open] { animation: none; } .bk__bar i { transition: none; } }
+@media (max-width: 479px) { .bk__form { padding: 16px 16px 14px; } }

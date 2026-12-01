@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shopify emails going to spam? Free check and fix | Inboxworthy</title>
+<meta name="description" content="Order confirmations or Klaviyo emails landing in spam? Check your Shopify store's SPF and DMARC free in 10 seconds. We fix the sending and rebuild your emails: $990, done in 10 days.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://inboxworthy.email/#org","name":"Inboxworthy","url":"https://inboxworthy.email/","logo":"https://inboxworthy.email/favicon.svg","email":"hello@inboxworthy.email","description":"Email deliverability fixes for Shopify stores in the US and UK."},
+ {"@type":"WebSite","@id":"https://inboxworthy.email/#site","url":"https://inboxworthy.email/","name":"Inboxworthy","publisher":{"@id":"https://inboxworthy.email/#org"}},
+ {"@type":"Service","@id":"https://inboxworthy.email/#inbox-fix","name":"The Inbox Fix","serviceType":"Email deliverability fix for Shopify stores","provider":{"@id":"https://inboxworthy.email/#org"},"areaServed":["US","GB"],"audience":{"@type":"BusinessAudience","audienceType":"Shopify store owners"},"description":"Fixes SPF, DKIM, DMARC and one-click unsubscribe in stages, and rebuilds a Shopify store's 6 order and shipping emails plus a 3-email abandoned-checkout flow in its brand. Done in 10 days, guaranteed to pass Gmail's and Microsoft's authentication checks or no charge.","offers":{"@type":"Offer","price":"990","priceCurrency":"USD","url":"https://inboxworthy.email/#price","availability":"https://schema.org/InStock"}},
+ {"@type":"FAQPage","@id":"https://inboxworthy.email/#faq","mainEntity":[
+  {"@type":"Question","name":"Can you guarantee my emails reach the inbox?","acceptedAnswer":{"@type":"Answer","text":"No one can promise that: Gmail and Outlook decide for each person. We guarantee what we control. Your domain passes their authentication and one-click unsubscribe checks within 10 days of access, or you pay nothing."}},
+  {"@type":"Question","name":"We already have an abandoned-checkout flow. Is this for us?","acceptedAnswer":{"@type":"Answer","text":"We rebuild it in your brand, or tune the one you have. If your emails already land and look right, you may not need us, and we'll say so."}},
+  {"@type":"Question","name":"Do you need my Klaviyo or Shopify password?","acceptedAnswer":{"@type":"Answer","text":"No. You add us as a staff user with limited rights, and remove us when the fix is done."}},
+  {"@type":"Question","name":"Our developer manages our DNS. Does that work?","acceptedAnswer":{"@type":"Answer","text":"Yes. We send them a paste-ready sheet, or make the changes with limited access. You see every change first."}}
+ ]}
+]}
+</script>
+<meta name="site-kind" content="other"><meta name="page-type" content="service">
+<meta name="booking-email" content="fix@inboxworthy.email">
+<meta name="question-email" content="hello@inboxworthy.email">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inboxworthy: is your store's email landing in junk?">
+<meta property="og:description" content="A free 10-second domain check, then one fixed price: $990 for the sending, your order emails and your abandoned-checkout flow, done in 10 days.">
+<meta property="og:image" content="https://inboxworthy.email/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://inboxworthy.email/">
+<meta property="og:url" content="https://inboxworthy.email/">
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/ui/code/fragment.css">
+<link rel="stylesheet" href="assets/ui/doc/fragment.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(assets/fonts/hanken-grotesk-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url(assets/fonts/hanken-grotesk-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --p-bg: #ffffff; --p-surface: #f2f2f2; --p-ink: #0a0a0a; --p-muted: #6b6b6b;
+  --p-accent: #d92b21; --p-accent-ink: #ffffff; --p-action: #d92b21; --p-action-ink: #ffffff;
+  --p-inv-bg: #000000; --p-inv-surface: #010101; --p-inv-ink: #ffffff; --p-inv-muted: #868686;
+  --p-inv-accent: #d92b21; --p-inv-accent-ink: #ffffff; --p-inv-action: #d92b21; --p-inv-action-ink: #ffffff;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.038em;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --ok-bg: #e3f1e8; --ok-ink: #17643f; --bad-bg: #fbe5e3; --bad-ink: #a3190f;
+  --warn-bg: #fdf0d3; --warn-ink: #7a4a00; --idle-bg: #eeeeee; --idle-ink: #4a4a4a;
+}
+::selection { background: color-mix(in oklab, var(--p-accent) 20%, white); color: var(--p-ink); }
+input { caret-color: var(--p-accent); }
+.text-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.text-link:hover { color: var(--action); }
+.vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Dense layout: sections take their content's height,
+   one rhythm of 96px between sections on a desktop and 64 on a phone, never a forced full screen. */
+main > section, footer.closing { --h: 0; --hm: 0; }
+main > section.section, main > section.hero, footer.closing { height: auto; min-height: 0; }
+main > section.section { padding-top: 96px; padding-bottom: 96px; }
+main > section.hero { padding-top: calc(var(--nav) + 48px); padding-bottom: 72px; }
+main > section.statement { padding-top: 96px; padding-bottom: 96px; }
+main > section#who { padding-top: 48px; padding-bottom: 48px; }
+footer.closing { padding-top: 96px; padding-bottom: 48px; }
+footer.closing > .wrap { row-gap: 96px; }
+.hero--split .hero__grid { align-items: start; }
+.hero--split .hero__media { height: auto; min-height: 0; background: none; overflow: visible; border-radius: 0; flex: none; }
+.shot { align-self: start; display: flex; align-items: flex-start; justify-content: flex-start; }
+.shot > .ui { width: 100%; max-width: none; box-shadow: 0 1px 2px rgb(0 0 0 / .06), 0 8px 24px rgb(0 0 0 / .08); }
+.shot > .ui-doc { width: 100%; padding-right: 0; }
+.shot .ui-doc__page { border-bottom: 1px solid var(--u-line-2); border-radius: var(--u-r); }
+.shot .ui-doc__note { position: static; width: auto; margin-top: 12px; }
+.card > .panel { background: var(--g-alt); }
+@media (max-width: 639px) {
+  main > section.section, main > section.statement { padding-top: 64px; padding-bottom: 64px; }
+  main > section.hero { padding-top: calc(var(--nav) + 24px); padding-bottom: 56px; }
+  main > section#who { padding-top: 40px; padding-bottom: 40px; }
+  footer.closing { padding-top: 64px; padding-bottom: 32px; }
+  footer.closing > .wrap { row-gap: 64px; }
+  .hero__media { margin-top: var(--s-6); }
+}
+
+/* the instant check: one field, one button */
+.check { display: grid; gap: var(--s-3); margin-top: var(--s-7); max-width: 600px; }
+.check .field { gap: var(--s-2); }
+.check__row { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.check__row input { flex: 1 1 220px; min-width: 0; }
+.check__row .btn { flex: none; }
+.check__micro { margin: 0; font-size: var(--t-small); color: var(--ink); }
+@media (max-width: 639px) { .check__row .btn { flex: 1 1 100%; } }
+@media (min-width: 1024px) { main > section.hero { min-height: 100vh; min-height: 100svh; } }
+.check__status { margin: 0; min-height: 1.5em; font-size: var(--t-small); font-weight: 500; }
+.check__status:empty { min-height: 0; }
+.hero__checks { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: var(--s-6); font-size: var(--t-small); color: var(--ink); }
+.hero__checks span { display: inline-flex; align-items: center; gap: 8px; }
+.hero__checks img { width: 20px; height: 20px; object-fit: contain; }
+
+/* reports: the result and the offer first, the rows after */
+.rep { width: 100%; padding: 0; }
+.rep__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; padding: 14px 20px 12px; border-bottom: 1px solid var(--u-line); }
+.rep__title { margin: 0; font: 600 15px/1.35 var(--font-text); color: var(--u-ink); overflow-wrap: anywhere; }
+.rep__meta { margin-left: auto; font-size: 13px; color: var(--u-muted); }
+.rep__top { display: grid; gap: 8px; padding: 16px 20px 18px; border-bottom: 1px solid var(--u-line); background: var(--u-surface); }
+.rep__sum { margin: 0; font: 600 24px/1.2 var(--font-display); letter-spacing: -0.015em; color: var(--u-ink); overflow-wrap: anywhere; }
+.rep__offer { margin: 0; font: 600 16px/1.4 var(--font-text); color: var(--u-ink); }
+.rep__note { margin: 0; font-size: 13px; line-height: 1.5; color: var(--u-muted); }
+.rep__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 4px; }
+.rep__actions .btn { width: 100%; justify-content: center; }
+.rep__list { list-style: none; margin: 0; padding: 0 20px; }
+.rep__row { padding: 10px 0; border-bottom: 1px solid var(--u-line); }
+.rep__row:last-child { border-bottom: 0; }
+.rep__line { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 500 14px/1.4 var(--font-text); color: var(--u-ink); }
+.rep__why { margin: 3px 0 0; min-height: 1.5em; font-size: 13px; line-height: 1.5; color: var(--u-muted); overflow-wrap: anywhere; }
+.rep__s { flex: none; font: 600 12px/1 var(--font-text); padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
+.rep__s--pass { background: var(--ok-bg); color: var(--ok-ink); }
+.rep__s--fail { background: var(--bad-bg); color: var(--bad-ink); }
+.rep__s--weak { background: var(--warn-bg); color: var(--warn-ink); }
+.rep__s--info, .rep__s--na, .rep__s--later, .rep__s--wait, .rep__s--busy, .rep__s--unknown { background: var(--idle-bg); color: var(--idle-ink); }
+.rep__s--unknown { box-shadow: inset 0 0 0 1px #8a8a8a; }
+.rep__s--busy { animation: rep-pulse 1.1s ease-in-out infinite; }
+@keyframes rep-pulse { 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .rep__s--busy { animation: none; } }
+.rep__records { padding: 0 20px 14px; font-size: 13px; color: var(--u-muted); }
+.rep__records summary { cursor: pointer; padding: 10px 0 4px; font-weight: 500; color: var(--u-ink); width: max-content; max-width: 100%; }
+.rep__records code { display: block; margin-top: 6px; padding: 8px 10px; border-radius: 6px; background: var(--u-surface); color: var(--u-ink); font: 12px/1.5 var(--mono); overflow-wrap: anywhere; white-space: pre-wrap; }
+@media (max-width: 479px) { .rep__why { min-height: 3em; } .rep__head, .rep__top, .rep__list, .rep__records { padding-left: 16px; padding-right: 16px; } }
+
+/* who does the work, and why to trust it */
+.who__person { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: var(--s-5); align-items: flex-start; }
+.who .who__mark { --lm: 64px; }
+.who h3 { margin: 0 0 var(--s-2); font-size: var(--t-lead); }
+.who p { margin: 0; }
+.who__links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: var(--s-3) !important; font-size: var(--t-small); }
+
+/* lists with a tick, and the problem in the buyer's words */
+.included { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; gap: var(--s-3); }
+.included li { position: relative; padding-left: 30px; font-size: var(--t-body); line-height: 1.5; }
+.included li::before { content: ""; position: absolute; left: 4px; top: .3em; width: 7px; height: 13px; border: solid var(--ok-ink); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.ground-inverse .included li::before { border-color: #7fd3a3; }
+.facts { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-3); }
+.facts li { font-size: var(--t-body); line-height: 1.6; }
+.notes { margin-top: var(--s-6); font-size: var(--t-small); color: inherit; }
+.asked { margin: var(--s-6) 0 0; padding: 0; list-style: none; display: grid; gap: var(--s-3); }
+.asked li { font-size: var(--t-lead); line-height: 1.45; }
+.asked a { color: inherit; }
+.asked__src { display: block; margin-top: 2px; font-size: var(--t-small); color: inherit; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); margin-top: var(--s-7); }
+
+/* order emails: Shopify's default beside the same email in the store's brand */
+.mails { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5); align-items: start; }
+@media (max-width: 767px) { .mails { grid-template-columns: 1fr; } }
+.mail { margin: 0; border-radius: 14px; background: #fff; border: 1px solid #e4e4e4; overflow: hidden; box-shadow: 0 1px 2px rgb(0 0 0 / .05), 0 10px 26px rgb(0 0 0 / .07); font-family: var(--font-text); color: #222; }
+.mail__bar { display: flex; justify-content: space-between; gap: 8px; padding: 10px 14px; border-bottom: 1px solid #ececec; font-size: 12px; color: #6b6b6b; }
+.mail__bar b { color: #222; font-weight: 600; }
+.mail__body { padding: 20px 18px 22px; display: grid; gap: 12px; font-size: 13px; line-height: 1.5; }
+.mail--plain .mail__shop { font: 600 15px/1.2 var(--font-text); color: #333; }
+.mail--plain .mail__h { margin: 0; font: 600 18px/1.25 var(--font-text); color: #222; }
+.mail--plain .mail__btn { justify-self: start; padding: 9px 14px; border-radius: 4px; background: #1773b0; color: #fff; font-weight: 600; font-size: 12px; }
+.mail__line { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #efefef; }
+.mail__line span:last-child { font-variant-numeric: tabular-nums; }
+.mail--brand { background: #f7f3ec; border-color: #e3dccf; color: #1f2a26; }
+.mail--brand .mail__bar { background: #fff; }
+.mail__band { display: flex; justify-content: space-between; align-items: center; padding: 16px 18px; background: #1f3a33; color: #f7f3ec; }
+.mail__logo { font: 700 15px/1 var(--font-text); letter-spacing: .14em; text-transform: uppercase; }
+.mail__no { font-size: 12px; opacity: .8; }
+.mail--brand .mail__h { margin: 0; font: 600 22px/1.2 var(--font-display); letter-spacing: -0.01em; color: #1f2a26; }
+.mail__track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; font-size: 11px; color: #5b6762; }
+.mail__track span { display: grid; gap: 6px; }
+.mail__track span::before { content: ""; height: 4px; border-radius: 2px; background: #d6cfc2; }
+.mail__track .on::before { background: #b5532a; }
+.mail__item { display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 10px; background: #fff; }
+.mail__thumb { flex: none; width: 44px; height: 44px; border-radius: 8px; background: linear-gradient(135deg, #c9b79c, #8f7a5c); }
+.mail__item div { display: grid; gap: 2px; font-size: 12px; }
+.mail__item b { font-size: 13px; }
+.mail--brand .mail__btn { justify-self: start; padding: 11px 18px; border-radius: 999px; background: #b5532a; color: #fff; font-weight: 600; font-size: 13px; }
+.mail__help { font-size: 12px; color: #5b6762; }
+.mail-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 var(--s-3); }
+.mail-tag { font: 600 12px/1 var(--font-text); padding: 6px 10px; border-radius: 999px; background: var(--idle-bg); color: var(--idle-ink); }
+.mail-tag--ok { background: var(--ok-bg); color: var(--ok-ink); }
+
+/* the price: one card */
+.price { display: flex; flex-direction: column; gap: var(--s-4); }
+.price__amount { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0; }
+.price__amount strong { font: 600 var(--t-h1)/1 var(--font-display); letter-spacing: -0.035em; font-variant-numeric: tabular-nums; }
+.price__amount span { color: var(--muted); }
+.price .rows { width: 100%; max-width: none; }
+.price__book { display: grid; gap: var(--s-2); }
+.price__book .btn { justify-self: start; }
+.price__small { margin: 0; font-size: var(--t-small); color: var(--ink); line-height: 1.55; }
+.guarantee { padding: var(--s-4) var(--s-5); border-radius: 12px; background: var(--ok-bg); color: #0f3d26; }
+.guarantee h3 { margin: 0 0 4px; font-size: var(--t-body); font-weight: 600; }
+.guarantee p { margin: 0; font-size: var(--t-small); line-height: 1.55; }
+.anchor { margin-top: var(--s-7); padding-left: var(--s-4); border-left: 3px solid var(--p-accent); }
+.anchor h3 { margin: 0 0 4px; font-size: var(--t-lead); }
+.anchor p { margin: 0; }
+/* Phones: the price card comes before the comparison, so $990 is read first and the lower freelance prices read as context. */
+@media (max-width: 767px) {
+  #price .grid { display: flex; flex-direction: column; }
+  #price .span-5 { display: contents; }
+  #price .section-head { order: 1; }
+  #price .span-6 { order: 2; }
+  #price .anchor { order: 3; margin-top: var(--s-6); }
+}
+</style>
+<link rel="stylesheet" href="assets/live/live.css">
+<link rel="stylesheet" href="assets/finish.css">
+<link rel="stylesheet" href="assets/book.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="modulepreload" href="assets/check/dns-check.js">
+</head>
+<body>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#fix">The fix</a></div>
+      <div class="nav__item"><a class="nav__link" href="#how">How it works</a></div>
+      <div class="nav__item"><a class="nav__link" href="#price">Price</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Questions</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="lm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Inboxworthy</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="nav">Book the Inbox Fix</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <h1 id="hero-h">Shopify stores: is your email landing in junk?</h1>
+        <p class="hero__lead">Type your domain and see what Gmail and Outlook check, in 10 seconds. If something fails, we fix the sending and rebuild your order and abandoned-checkout emails in your brand, in 10 days.</p>
+        <form class="check" id="check" novalidate data-check>
+          <div class="field">
+            <label for="check-domain">Your store's domain</label>
+            <div class="check__row">
+              <input id="check-domain" name="d" type="text" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourstore.com" required aria-describedby="check-err check-micro">
+              <button class="btn btn--primary" type="submit" data-check-btn>Check my domain</button>
+            </div>
+            <p class="field__error" id="check-err" hidden></p>
+          </div>
+          <p class="check__micro" id="check-micro">Free. It reads public DNS records only, so there's no login.</p>
+          <p class="check__status" role="status" data-check-status></p>
+        </form>
+        <p class="hero__checks">Checked against the sender rules of <span><img src="assets/icons/gmail.svg" alt="" width="20" height="16">Gmail</span> <span><img src="assets/icons/outlook.svg" alt="" width="20" height="20">Outlook</span></p>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <div class="shot">
+          <div class="ui ui-panel rep" id="report" role="region" aria-labelledby="rep-title" data-report data-state="idle">
+            <div class="rep__head"><p class="rep__title" id="rep-title" data-rep-title>Your domain report</p><span class="rep__meta" data-rep-meta>Not checked yet</span></div>
+            <div class="rep__top">
+              <p class="rep__sum" data-rep-sum>Type your domain to fill this in</p>
+              <p class="rep__offer" data-rep-offer>Anything that fails, fixed in 10 days</p>
+              <p class="rep__note" data-rep-note>One fixed price, guaranteed on the checks.</p>
+              <div class="rep__actions"><a class="btn btn--secondary" href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="report">Book the Inbox Fix</a></div>
+            </div>
+            <ul class="rep__list" data-rep-list>
+              <li class="rep__row" data-row="spf"><div class="rep__line"><span>SPF record</span><span class="rep__s rep__s--wait">Waiting</span></div><p class="rep__why">Lists the servers allowed to send email as your domain.</p></li>
+              <li class="rep__row" data-row="spf-lookups"><div class="rep__line"><span>SPF lookups</span><span class="rep__s rep__s--wait">Waiting</span></div><p class="rep__why">Receivers allow 10 DNS lookups. One more and SPF fails.</p></li>
+              <li class="rep__row" data-row="dmarc"><div class="rep__line"><span>DMARC policy</span><span class="rep__s rep__s--wait">Waiting</span></div><p class="rep__why">Tells receivers what to do with email that fakes your domain.</p></li>
+              <li class="rep__row" data-row="dmarc-rua"><div class="rep__line"><span>DMARC reports</span><span class="rep__s rep__s--wait">Waiting</span></div><p class="rep__why">Sends you a daily summary of who emails as your domain.</p></li>
+              <li class="rep__row" data-row="dkim" data-static><div class="rep__line"><span>DKIM signature</span><span class="rep__s rep__s--later">In the fix</span></div><p class="rep__why">DKIM sits under a name your email platform picks, so a lookup can't find it. We read it from your own emails on day 1.</p></li>
+              <li class="rep__row" data-row="mx"><div class="rep__line"><span>Mail provider</span><span class="rep__s rep__s--wait">Waiting</span></div><p class="rep__why">Where replies to your campaigns arrive.</p></li>
+            </ul>
+            <details class="rep__records" data-rep-records><summary>See the raw records</summary><code data-rep-raw>Check a domain to see its SPF and DMARC records here.</code></details>
+          </div>
+        </div>
+        <p class="vh" aria-live="polite" data-rep-live></p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section ground-surface" id="who" aria-labelledby="who-h">
+    <div class="wrap">
+      <h2 class="vh" id="who-h">Who does the work</h2>
+      <div class="grid who">
+        <div class="span-6 who__person">
+          <span class="lm who__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <div><h3>Inboxworthy does every fix</h3><p>We fix your records and build your emails ourselves. Nothing is outsourced. Your contact from the first message to the re-check is Mika M. You see every change in writing before it's made.</p></div>
+        </div>
+        <div class="span-3"><h3>Google's and Microsoft's sender rules</h3><p>Every check follows the rules they publish.</p>
+          <p class="who__links"><a class="link" href="https://support.google.com/a/answer/14229414" rel="noopener">Google's rules</a><a class="link" href="https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730" rel="noopener">Microsoft's rules</a></p></div>
+        <div class="span-3"><h3>Staff access, never passwords</h3><p>You add us as a staff user with limited rights, and remove us when the fix is done.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fix" aria-labelledby="fix-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="fix-h">The Inbox Fix changes three things in 10 days</h2>
+          <p>Customers open the order email to check their order went through. When it lands in junk, or looks like it came from nobody, they email you instead.</p>
+        </div>
+        <ul class="included">
+          <li><b>Order and shipping emails in your brand.</b> Shopify's 6 most-read emails, rebuilt and tested in Gmail, Outlook and Apple Mail, light and dark.</li>
+          <li><b>An abandoned-checkout flow.</b> 3 emails, at 1 hour, 1 day and 3 days, copy included, so every customer who leaves a checkout hears from you.</li>
+          <li><b>Sending that passes the checks.</b> SPF, DKIM, DMARC and one-click unsubscribe, changed in stages so nothing breaks.</li>
+        </ul>
+        <p class="notes">The source of every email is yours to keep.</p>
+      </div>
+      <div class="span-6 start-7">
+        <div class="compare" data-compare>
+          <p class="compare__tags"><span class="mail-tag">Shopify's default</span><span class="mail-tag mail-tag--ok">After the Inbox Fix</span></p>
+          <div class="compare__stage">
+            <figure class="mail mail--brand" role="img" aria-label="The same order confirmation in Ferrowood Supply's brand: logo band, order status tracker, the item, a tracking button">
+          <div class="mail__bar"><b>Ferrowood Supply</b><span>Your order is in</span></div>
+          <div class="mail__band"><span class="mail__logo">Ferrowood</span><span class="mail__no">Order 1042</span></div>
+          <div class="mail__body">
+            <p class="mail__h">Your order is in, Sam</p>
+            <p class="mail__p">We're oiling your board now. It ships within 2 days, and we'll email the tracking link.</p>
+            <div class="mail__track"><span class="on">Ordered</span><span>Shipped</span><span>Out for delivery</span><span>Delivered</span></div>
+            <div class="mail__item"><svg class="mail__thumb" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#efe7da"/><rect x="7" y="13" width="34" height="22" rx="1.5" fill="#7a5233"/><path d="M9 18c8-2 16 2 30-1M9 24c9-3 18 3 30 0M9 30c10-2 17 1 30-1" stroke="#5e3d24" stroke-width=".9" fill="none" opacity=".8"/><circle cx="36" cy="18" r="1.8" fill="#efe7da"/></svg><div><b>Walnut serving board</b><span>Qty 1 · oiled by hand</span></div><span class="mail__price">$58.00</span></div>
+            <div class="mail__sum"><div><span>Subtotal</span><span>$58.00</span></div><div><span>Shipping</span><span>$6.50</span></div><div class="mail__total"><span>Total paid</span><span>$64.50</span></div></div>
+            <span class="mail__btn">Track your order</span>
+            <span class="mail__help">Questions? Reply to this email and a person answers.</span>
+          </div>
+        </figure>
+            <figure class="mail mail--plain" role="img" aria-label="Shopify's default order confirmation for Ferrowood Supply: plain text, a blue button, no brand">
+          <div class="mail__bar"><b>Ferrowood Supply</b><span>Order #1042 confirmed</span></div>
+          <div class="mail__body">
+            <div class="mail__shoprow"><span class="mail__shop">Ferrowood Supply</span><span class="mail__ord">ORDER #1042</span></div>
+            <p class="mail__h">Thank you for your purchase!</p>
+            <span>Hi Sam, we're getting your order ready to be shipped. We will notify you when it has been sent.</span>
+            <div class="mail__cta"><span class="mail__btn">View your order</span><span class="mail__or">or <u>Visit our store</u></span></div>
+            <p class="mail__sec">Order summary</p>
+            <div class="mail__item mail__item--plain"><span class="mail__thumb mail__thumb--plain" aria-hidden="true"></span><div><span>Walnut serving board × 1</span></div><span class="mail__price">$58.00</span></div>
+            <div class="mail__sum"><div><span>Subtotal</span><span>$58.00</span></div><div><span>Shipping</span><span>$6.50</span></div><div class="mail__total"><span>Total</span><span>$64.50 USD</span></div></div>
+          </div>
+        </figure>
+            <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Slide between Shopify's default order email and the same email after the Inbox Fix">
+            <span class="compare__line" aria-hidden="true"><span class="compare__knob">&lsaquo;&rsaquo;</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface why" id="why" aria-labelledby="why-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 why__text" data-moment="word-highlight">
+        <p class="t-label">Why now</p>
+        <h2 class="mo-wh__text" id="why-h">Since November 2025 Gmail can <strong>reject</strong> store email that fails its checks. Your customers never see it.</h2>
+        <div class="why__mark" data-trace-mark>
+          <span class="lm lm--missing" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <p>The square in our mark is the email that lands. When the checks fail, it never does.</p>
+        </div>
+      </div>
+      <div class="span-6 start-7 why__visual" data-why-visual>
+        <div class="phone" role="img" aria-label="Example: Sam's inbox on a phone. New emails keep arriving, but the order confirmation from Ferrowood Supply never does because Gmail rejected it. Minutes later Sam emails the store to ask if the order went through.">
+          <div class="phone__screen">
+            <div class="phone__bar"><span>10:02</span><span class="phone__island"></span><span class="phone__dots"><i></i><i></i><i></i></span></div>
+            <div class="phone__head"><b>Inbox</b><span class="phone__search">Search in mail</span></div>
+            <ul class="phone__list">
+              <li class="phone__mail phone__mail--new" style="--d:2.6s"><span class="phone__av">C</span><div><b>Calendar</b><span>Dentist on Tuesday at 10:00</span></div><time>9:58</time></li>
+              <li class="phone__mail phone__mail--new" style="--d:2s"><span class="phone__av">M</span><div><b>Mom</b><span>Photos from Sunday</span></div><time>9:51</time></li>
+              <li class="phone__mail phone__mail--new" style="--d:1.4s"><span class="phone__av">B</span><div><b>Bank</b><span>Your statement is ready</span></div><time>9:44</time></li>
+              <li class="phone__ghost"><span class="phone__av phone__av--ghost"></span><div><b>Ferrowood Supply</b><span>Your order is in, Sam</span></div><span class="phone__tag">Never arrived</span></li>
+              <li class="phone__mail"><span class="phone__av">N</span><div><b>Newsletter</b><span>Weekend reading</span></div><time>9:30</time></li>
+              <li class="phone__mail"><span class="phone__av">D</span><div><b>Delivery</b><span>Your parcel is out for delivery</span></div><time>8:55</time></li>
+              <li class="phone__mail"><span class="phone__av">G</span><div><b>Gym</b><span>Thursday's class moves to 6 pm</span></div><time>8:12</time></li>
+              <li class="phone__mail"><span class="phone__av">A</span><div><b>Alex</b><span>Dinner on Friday?</span></div><time>Mon</time></li>
+              <li class="phone__mail"><span class="phone__av">P</span><div><b>Photos</b><span>Your memories from last week</span></div><time>Sun</time></li>
+            </ul>
+            <span class="phone__home"></span>
+            
+          </div>
+        </div>
+        <div class="ask">
+          <div class="ask__head"><b>Sam</b><span>to you, 10:03</span></div>
+          <p>Hi, I just placed order #1042 but never got a confirmation. Did it go through?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="how-h">From your report to fixed, in 3 steps</h2>
+        <p>No password changes hands, and nothing goes live before you approve it.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--row card--open span-4">
+          <span class="step-num">1</span>
+          <h3>Step 1: your report</h3>
+          <p>Check your domain above, or open the Snapshot we sent you: your own emails, in the folder they landed in.</p>
+          <div class="panel" data-tilt="5"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:40px;--ay-sm:16px"><div class="ui ui-panel rep"><div class="rep__head"><span class="rep__title">Snapshot</span><span class="rep__meta">4 to fix</span></div><ul class="rep__list"><li class="rep__row"><div class="rep__line"><span>Welcome at Outlook</span><span class="rep__s rep__s--fail">Junk</span></div></li><li class="rep__row"><div class="rep__line"><span>Abandoned checkout</span><span class="rep__s rep__s--fail">Never came</span></div></li><li class="rep__row"><div class="rep__line"><span>Order emails</span><span class="rep__s rep__s--weak">Default</span></div></li><li class="rep__row"><div class="rep__line"><span>SPF lookups</span><span class="rep__s rep__s--fail">13 of 10</span></div></li></ul></div></div></div></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">2</span>
+          <h3>Step 2: the fix, in 10 days</h3>
+          <p>Records first, in stages, so nothing breaks. Then your new emails, with two rounds of changes.</p>
+          <div class="panel" data-tilt="5"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:40px;--ay-sm:16px"><div class="ui ui-panel ui-code" data-ui="code"><div class="ui-code__tabs"><span class="ui-code__tab is-on"><i class="ui-code__lang">DNS</i>_dmarc</span><span class="ui-spacer"></span><span class="ui-chip ui-chip--plain ui-code__chip">1 change</span></div><pre class="ui-code__pre"><code><span class="ui-code__ln" data-n="1"><span class="c">; before</span></span>
+<span class="ui-code__ln" data-n="2"><span class="f">v=DMARC1</span>; p=none</span>
+<span class="ui-code__ln" data-n="3"><span class="c">; day 2</span></span>
+<span class="ui-code__ln is-mark" data-n="4"><span class="f">v=DMARC1</span>; p=none; rua=...</span>
+<span class="ui-code__ln" data-n="5"><span class="c">; quarantine once reports show every sender passes</span></span></code></pre><div class="ui-code__hint"><span class="ui-dot"></span><span>Reports first, so nothing real gets blocked.</span></div></div></div></div></div>
+        </article>
+        <article class="card card--row card--open span-4">
+          <span class="step-num">3</span>
+          <h3>Step 3: the re-check report</h3>
+          <p>The same checks run again beside the first ones. You get the before-and-after report and the source of every email.</p>
+          <div class="panel" data-tilt="5"><div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:40px;--ay-sm:16px"><div class="ui ui-panel rep"><div class="rep__head"><span class="rep__title">Re-check</span><span class="rep__meta">4 of 4 fixed</span></div><ul class="rep__list"><li class="rep__row"><div class="rep__line"><span>Welcome at Outlook</span><span class="rep__s rep__s--pass" data-from="Junk">Inbox</span></div></li><li class="rep__row"><div class="rep__line"><span>Abandoned checkout</span><span class="rep__s rep__s--pass" data-from="Never came">Arrives</span></div></li><li class="rep__row"><div class="rep__line"><span>Order emails</span><span class="rep__s rep__s--pass" data-from="Default">Your brand</span></div></li><li class="rep__row"><div class="rep__line"><span>SPF lookups</span><span class="rep__s rep__s--pass" data-from="13 of 10">7 of 10</span></div></li></ul></div></div></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="price" aria-labelledby="price-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="price-h">One price for the whole Inbox Fix</h2>
+          <p>No retainer and no hourly bill. Half when we start, half when the re-check passes.</p>
+        </div>
+        <div class="anchor">
+          <h3>What the same work costs elsewhere</h3>
+          <p>A freelance Klaviyo flow setup on its own is listed at $95 to $850 (<a class="text-link" href="https://fiverr.com/paperandpixel/klaviyo-flow-design-quick-template-set-up" rel="noopener">Fiverr</a>, <a class="text-link" href="https://contra.com/s/rsQFkR7Z-flows-setup-in-klaviyo" rel="noopener">Contra</a>). The Inbox Fix adds your sending records and your 6 order emails, with the result guaranteed in writing.</p>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <div class="card card--plan price">
+          <p class="price__amount"><strong data-count="990" data-prefix="$">$990</strong><span>one store, done in 10 days</span></p>
+          <ul class="rows">
+            <li><span class="rows__name">When we start</span><span class="rows__value">$495</span></li>
+            <li><span class="rows__name">When the re-check passes</span><span class="rows__value">$495</span></li>
+          </ul>
+          <div class="guarantee"><h3>The guarantee</h3><p>If your domain doesn't pass Gmail's and Microsoft's authentication and one-click unsubscribe checks within 10 days of access, you pay nothing and we refund the first half. Two rounds of changes on every email.</p></div>
+          <div class="price__book">
+            <a class="btn btn--primary" href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="price">Book the Inbox Fix</a>
+            <p class="price__small">Booking takes four short questions. We reply with a start date, and nothing is charged before you agree to it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="faq-h">Questions before you book</h2>
+          <p>Something else? Email <a class="link" href="mailto:hello@inboxworthy.email" data-question data-track="faq">hello@inboxworthy.email</a>.</p>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <div class="faq">
+          <div class="faq__item"><h3>Can you guarantee my emails reach the inbox?</h3><p>No one can promise that: Gmail and Outlook decide for each person. We guarantee what we control. Your domain passes their authentication and one-click unsubscribe checks within 10 days of access, or you pay nothing.</p></div>
+          <div class="faq__item"><h3>You sent me a Snapshot. How did you get it?</h3><p>We joined your store's list from our own test inboxes at Gmail, Outlook and Yahoo, and took a picture of where your email landed. We never place an order, and we unsubscribe within 7 days.</p></div>
+          <div class="faq__item"><h3>We already have an abandoned-checkout flow. Is this for us?</h3><p>We rebuild it in your brand, or tune the one you have. If your emails already land and look right, you may not need us, and we'll say so.</p></div>
+          <div class="faq__item"><h3>Do you need my Klaviyo or Shopify password?</h3><p>No. You add us as a staff user with limited rights, and remove us when the fix is done.</p></div>
+          <div class="faq__item"><h3>Our developer manages our DNS. Does that work?</h3><p>Yes. We send them a paste-ready sheet, or make the changes with limited access. You see every change first.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <span class="lm lm--xl close__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <h2 id="close-h">Fix your store's email before your next big send</h2>
+        <p>$990, done in 10 days, guaranteed on the checks. <a class="text-link" href="#top" data-to-check>Or check your domain first.</a></p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="close">Book the Inbox Fix<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="lm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Inboxworthy</a>
+          <p class="footer__lede">Shopify store emails that land in the inbox, in your brand.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>The fix</h3><ul><li><a href="https://inboxworthy.email/shopify-emails-going-to-spam">Emails going to spam?</a></li><li><a href="#fix">What changes</a></li><li><a href="#how">How it works</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Questions</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Gmail</h3><ul><li><a href="https://support.google.com/a/answer/14229414" rel="noopener">Sender rules</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Outlook</h3><ul><li><a href="https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730" rel="noopener">Sender rules</a></li><li><a href="https://support.microsoft.com/en-us/outlook/fix-ndr-error-550-5-7-515-in-outlook-com" rel="noopener">The 550 5.7.515 bounce</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="footer">Book the fix</a></li><li><a href="mailto:hello@inboxworthy.email" data-question data-track="footer">Ask a question</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Inboxworthy. Gmail, Outlook, Yahoo, Klaviyo and Shopify are trademarks of their owners. Ferrowood Supply is a made-up store used for the examples.</span>
+        <span><a href="https://inboxworthy.email/impressum">Impressum</a> · <a href="https://inboxworthy.email/privacy">Privacy</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:fix@inboxworthy.email?subject=Inbox%20Fix" data-book="fix" data-track="bar">Book the Inbox Fix</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/check/check-page.js"></script>
+<script type="module" src="assets/live/live.js"></script>
+<script type="module" src="assets/book.js"></script>
+<script src="/assets/favicon-anim.js" defer></script>
+</body>
+</html>

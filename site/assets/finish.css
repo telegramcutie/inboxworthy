@@ -1,0 +1,51 @@
+/* Finish layer, loaded last (squarer corners).
+   One corner scale: 2px small parts, 3px buttons and inner boxes, 4px cards and panels.
+   The phone mockup keeps its hardware shape; the logo mark keeps its dots. */
+:root, html[data-radius] { --r-sm: 2px; --r-md: 3px; --r-lg: 4px; --r-btn: 3px; --ui-radius: 4px; }
+html[data-radius] .card { --c-r: 4px; }
+html[data-radius] .panel { --p-r: 3px; }
+.rep, .ui-panel { border-radius: 4px; }
+.rep__s, .mail-tag, .phone__tag, .ui-chip, .panel__status { border-radius: 2px; }
+.check__row input, .field input { border-radius: 3px; }
+.compare__stage { border-radius: 4px; }
+.ask { border-radius: 4px; }
+
+/* The guarantee and the price comparison: full hairline boxes, no side bar. */
+.guarantee { border-radius: 3px; border: 1px solid #b7d9c3; }
+.anchor { margin-top: var(--s-7); padding: 16px 20px; border: 1px solid #dcdcdc; border-left: 1px solid #dcdcdc; border-radius: 3px; background: #fff; }
+.anchor h3 { font-size: var(--t-body); font-weight: 600; }
+
+/* Email mockups: printed-receipt precision instead of soft cards. */
+.mail { border-radius: 4px; box-shadow: 0 1px 2px rgb(0 0 0 / .06), 0 12px 32px rgb(0 0 0 / .08); }
+.mail__body { gap: 14px; font-size: 13.5px; }
+.mail__p { margin: -4px 0 0; color: #3d4a45; line-height: 1.55; }
+.mail--brand .mail__h { font-size: 23px; letter-spacing: -0.015em; }
+.mail__logo { font-size: 14px; letter-spacing: .2em; }
+.mail__track { gap: 6px; font-size: 11px; }
+.mail__track span::before { height: 3px; border-radius: 0; }
+.mail__item { align-items: center; gap: 12px; padding: 10px 12px; border-radius: 2px; border: 1px solid #e6dfd2; }
+.mail__item > div { flex: 1; }
+.mail__thumb { flex: none; width: 48px; height: 48px; border-radius: 2px; display: block; }
+.mail__price { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 13px; }
+.mail__sum { display: grid; gap: 6px; font-variant-numeric: tabular-nums; }
+.mail__sum > div { display: flex; justify-content: space-between; gap: 12px; }
+.mail__sum span:first-child { color: #5b6762; }
+.mail__total { padding-top: 8px; margin-top: 2px; border-top: 1px solid #ddd5c7; font-weight: 600; }
+.mail__total span:first-child { color: inherit !important; }
+.mail--brand .mail__btn { justify-self: stretch; text-align: center; padding: 12px 18px; border-radius: 2px; letter-spacing: .01em; }
+.mail__help { border-top: 1px solid #e6dfd2; padding-top: 12px; }
+
+/* Shopify's default, drawn like the real template: plain, blue, generic. */
+.mail--plain .mail__body { font-size: 13px; color: #555; }
+.mail__shoprow { display: flex; justify-content: space-between; align-items: baseline; }
+.mail__ord { font-size: 11px; color: #999; letter-spacing: .04em; }
+.mail--plain .mail__h { color: #333; font-size: 18px; }
+.mail__cta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.mail--plain .mail__btn { border-radius: 4px; }
+.mail__or { font-size: 12px; color: #1773b0; }
+.mail__or u { text-underline-offset: 2px; }
+.mail__sec { margin: 6px 0 0; padding-top: 12px; border-top: 1px solid #ececec; font-weight: 600; color: #333; font-size: 14px; }
+.mail__item--plain { border: 0; padding: 0; background: none; }
+.mail__thumb--plain { width: 44px; height: 44px; border-radius: 6px; background: #f2f2f2; border: 1px solid #e5e5e5; }
+.mail--plain .mail__sum span:first-child { color: #777; }
+.mail--plain .mail__total { border-top-color: #ececec; }

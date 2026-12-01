@@ -1,0 +1,10 @@
+{
+  "name": "inboxworthy-showcase",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "test": "node --test tests/dns-check.test.mjs",
+    "start": "node tests/serve.mjs 5173"
+  }
+}
