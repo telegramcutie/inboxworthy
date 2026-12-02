@@ -23,12 +23,9 @@ Inboxworthy is my own small business. It fixes the emails Shopify stores send th
 
 The site lets a store owner type their domain and see what Gmail and Outlook check. I built all of it alone: the page, the check, the motion, the mail setup and the hosting. This repo is a viewable cut of the front end and the domain check. It is for viewing only (see [License](#license)).
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/hero-3d.png" alt="The page with the WebGL hero running"></td>
-    <td width="50%"><img src="docs/hero-mobile.png" alt="The page on a phone"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/hero-mobile.png" alt="The page on a phone" width="280">
+</p>
 
 ## The domain check
 
